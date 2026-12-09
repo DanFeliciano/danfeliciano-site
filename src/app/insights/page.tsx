@@ -22,6 +22,7 @@ export const metadata = createMetadata({
 const relatedLinks = [
   { label: "What I Fix", href: "/what-i-fix" },
   { label: "AI Time Saver Sprint", href: "/ai-time-saver-sprint" },
+  { label: "AI Business Value Calculator", href: "/ai-value-calculator" },
   { label: "Policy Forensics", href: "/policy-forensics" },
   { label: "Backlog Kill Kit", href: "/backlog-kill-kit" },
   {
