@@ -87,9 +87,9 @@ export function DaaiValueCalculator() {
         </div>
         <h3 className="mt-6 text-lg font-black">From time saved to net benefit</h3>
         <div className="mt-3 grid gap-3">
-          {[["Gross labor-cost equivalent",r.gross],["Potential expense reduction",r.potentialReduction],["Additional recurring cost",r.monthlyCost],["Net recurring benefit",r.monthlyNet]].map(([label,value]) => {
+          {[["Gross labor-cost equivalent",r.gross],["Potential expense reduction",r.potentialReduction],["Additional recurring cost",values.monthlyCost],["Net recurring benefit",r.monthlyNet]].map(([label,value]) => {
             const amount = Number(value);
-            const scale = Math.max(1,r.gross, r.monthlyCost, Math.abs(r.monthlyNet));
+            const scale = Math.max(1,r.gross, values.monthlyCost, Math.abs(r.monthlyNet));
             return <div key={label}>
               <div className="flex justify-between gap-3 text-xs font-bold text-slate-200"><span>{label}</span><span>{daaiMoney(amount)}</span></div>
               <div className="mt-1 h-3 overflow-hidden rounded-sm bg-white/10" aria-hidden="true"><div className={amount < 0 ? "h-full bg-red-300" : "h-full bg-signal"} style={{width: Math.abs(amount)/scale*100+"%"}}/></div>
