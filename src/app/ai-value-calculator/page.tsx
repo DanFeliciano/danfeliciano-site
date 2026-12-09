@@ -3,6 +3,7 @@ import { PageHeader } from "@/components/ui/page-header";
 import { DaaiValueCalculator } from "@/components/ui/daai-value-calculator";
 import { FinalCTA } from "@/components/ui/final-cta";
 import { createMetadata } from "@/lib/seo";
+import { pageHeroes } from "@/content/page-heroes";
 
 export const metadata = createMetadata({
   title: "AI Business Value Calculator | Dan Feliciano",
@@ -20,7 +21,7 @@ const steps = [
 
 export default function AiValueCalculatorPage() {
   return <main id="main-content">
-    <PageHeader eyebrow="AI business value calculator" title="Saving time is not the same as saving money." subhead="Estimate the capacity AI or automation could release, the expenses you could actually reduce, and whether the investment makes sense before committing to it." primaryAction={{ label: "Calculate potential value", href: "#calculator" }} secondaryAction={{ label: "Explore the AI Time Saver Sprint", href: "/ai-time-saver-sprint" }} />
+    <PageHeader {...pageHeroes["/ai-value-calculator"]} />
     <Section id="calculator" className="scroll-mt-24 bg-paper text-charcoal"><DaaiValueCalculator /></Section>
     <Section className="bg-white text-charcoal">
       <p className="text-xs font-black uppercase tracking-[0.12em] text-slate-500">From productivity to profitability</p>
