@@ -50,8 +50,9 @@ describe("seo helpers", () => {
   });
 
   it("has at least all required sitemap routes", () => {
-    expect(requiredRoutes).toHaveLength(20);
-    expect(indexableRoutes).toHaveLength(26);
+    expect(requiredRoutes).toHaveLength(21);
+    expect(requiredRoutes).toContain("/ai-value-calculator");
+    expect(indexableRoutes).toHaveLength(27);
     expect(requiredRoutes).toContain("/operational-visibility-diagnostic");
     expect(requiredRoutes).toContain(
       "/insights/your-ai-isnt-broken-your-business-is-invisible",
