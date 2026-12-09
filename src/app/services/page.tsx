@@ -228,6 +228,8 @@ export default function ServicesPage() {
         </div>
       </Section>
 
+      <Section className="bg-paper text-charcoal"><div className="max-w-3xl"><h2 className="text-3xl font-black sm:text-4xl">What could time saved actually be worth?</h2><p className="mt-4 text-base leading-7 text-slate-600">Test the capacity, avoidable expense, and cost assumptions for one workflow before investing in AI.</p><CtaButton className="mt-6" href="/ai-value-calculator">Estimate the financial impact</CtaButton></div></Section>
+
       <FinalCTA
         body="Start with the problem you can feel. Dan will help expose the cause, choose the right fix, and define the next action."
         cta="Start an Operational Visibility Diagnostic"

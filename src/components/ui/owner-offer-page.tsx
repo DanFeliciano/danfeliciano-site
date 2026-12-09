@@ -1,4 +1,5 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import { Section } from "@/components/layout/section";
 import { FinalCTA } from "@/components/ui/final-cta";
 import { JsonLd } from "@/components/ui/json-ld";
@@ -88,7 +89,7 @@ function OfferSectionBlock({ section }: { section: OfferSection }) {
   );
 }
 
-export function OwnerOfferPage({ offer }: { offer: OwnerOffer }) {
+export function OwnerOfferPage({ offer, afterIntro }: { offer: OwnerOffer; afterIntro?: ReactNode }) {
   const hero = pageHeroes[offer.href as keyof typeof pageHeroes];
   const [firstSection, ...remainingSections] = offer.sections;
 
@@ -110,6 +111,8 @@ export function OwnerOfferPage({ offer }: { offer: OwnerOffer }) {
           ))}
         </div>
       </Section>
+
+      {afterIntro}
 
       {remainingSections.map((section) => (
         <OfferSectionBlock key={section.title} section={section} />
