@@ -399,6 +399,7 @@ export default function HomePage() {
               where the business is losing time and which workflows are worth
               redesigning or automating.
             </p>
+            <CtaButton className="mt-6" href="/ai-value-calculator">Estimate what AI could actually save</CtaButton>
           </div>
         </Container>
       </section>
