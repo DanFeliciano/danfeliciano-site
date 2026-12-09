@@ -1,6 +1,7 @@
 "use client";
 
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useState } from "react";
+import { daaiHandoffKey } from "@/lib/daai-value";
 import {
   buildContactMailtoHref,
   desiredTimelineOptions,
@@ -19,6 +20,16 @@ export function ContactForm() {
   const [errors, setErrors] = useState<ContactFormErrors>({});
   const [status, setStatus] = useState("");
   const [emailHref, setEmailHref] = useState("");
+
+  useEffect(() => {
+    try {
+      const summary = sessionStorage.getItem(daaiHandoffKey);
+      sessionStorage.removeItem(daaiHandoffKey);
+      if (summary && summary.startsWith("DAAI business value estimate") && summary.length < 4000) {
+        setValues(current => ({ ...current, problemType: "We need AI or automation help", problemDescription: current.problemDescription || summary + "\n\nDescribe the workflow and what is getting stuck: " }));
+      }
+    } catch { /* Contact works without browser storage. */ }
+  }, []);
 
   function updateValue<K extends keyof ContactFormValues>(
     key: K,
