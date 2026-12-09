@@ -5,6 +5,7 @@ export const requiredRoutes = [
   "/services",
   "/backlog-kill-kit",
   "/ai-time-saver-sprint",
+  "/ai-value-calculator",
   "/operations-reset",
   "/owner-operating-system",
   "/policy-forensics",
