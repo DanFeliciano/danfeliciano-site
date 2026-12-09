@@ -33,6 +33,13 @@ export const pageHeroes = {
       href: "/what-i-fix",
     },
   },
+  "/ai-value-calculator": {
+    eyebrow: "AI business value calculator",
+    title: "Saving time is not the same as saving money.",
+    subhead: ["Estimate what a proposed workflow improvement could actually be worth before you invest."],
+    primaryAction: { label: "Calculate potential value", href: "#calculator" },
+    secondaryAction: { label: "Explore the AI Time Saver Sprint", href: "/ai-time-saver-sprint" },
+  },
   "/what-i-fix": {
     eyebrow: "What I Fix",
     title: "Which problem keeps coming back?",
